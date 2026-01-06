@@ -1,5 +1,6 @@
 
 
+
 import React, { Component } from 'react';
 import './App.css';
 
@@ -7,8 +8,8 @@ class App extends Component {
     constructor(){
         super();
         this.state = {data: {
-            name: "Erik Vance",
-            role: "Developer",
+            name: "Ernesto",
+            role: "hacker",
             bio: "Software Architect & Minimalist. Exploring the intersection of performance and design.",
             status: [{label: "Posts", value: "84"},
                      {label: "Followers", value: "2.5k"},
@@ -30,6 +31,14 @@ class App extends Component {
                         <button className='follow'>Follow</button>
                         <button className='message'>Message</button>
                     </div>
+                </div>
+                <div className='status'>
+                    {data.status.map((d)=>(
+                        <div className='info'>
+                            <legend className='value'>{d.value}</legend>
+                            <legend className='label'>{d.label.toUpperCase()}</legend>
+                        </div>
+                    ))}
                 </div>
             </div>
         );
