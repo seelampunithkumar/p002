@@ -1,7 +1,5 @@
 
 
-
-
 import React, { Component } from 'react';
 import './App.css';
 
@@ -24,7 +22,7 @@ class App extends Component {
         return (
             <div className='app'>
                 <div className='profile'>
-                    <img src={BASEURL+"public/cheguevara 1.jpg"} alt='' />
+                    <img src={BASEURL+"user.png"} alt='' />
                     <div className='info'>
                         <legend className='name'>{data.name}</legend>
                         <legend className='role'>{data.role}</legend>
@@ -32,14 +30,6 @@ class App extends Component {
                         <button className='follow'>Follow</button>
                         <button className='message'>Message</button>
                     </div>
-                </div>
-                <div className='status'>
-                    {data.status.map((d)=>(
-                        <div className='info'>
-                            <legend className='value'>{d.value}</legend>
-                            <legend className='label'>{d.label.toUpperCase()}</legend>
-                        </div>
-                    ))}
                 </div>
             </div>
         );
